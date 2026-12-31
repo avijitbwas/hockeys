@@ -2,13 +2,11 @@
 
 **Hockey's** is a responsive hockey club landing page built with **HTML**, **Tailwind CSS**, and **DaisyUI**. It highlights the club’s offerings, programs, merchandise, and essential contact info in a clean and modern layout. Fully optimized for all devices.
 
-[🔗 Live Demo](https://avijitbwas.github.io/hockeys)
+[Live Demo](https://avijitbwas.github.io/hockeys)
 
 ---
 
----
-
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **HTML5**
 - **Tailwind CSS**
@@ -16,20 +14,21 @@
 
 ---
 
-## 🌟 Features
+## Features
 
-- ✅ Responsive Navbar
-- ✅ Hero Section with Slider
-- ✅ Club Details & Mission
-- ✅ Training Programs Overview
-- ✅ Product Showcase Section
-- ✅ FAQ Section
-- ✅ Contact Form
-- ✅ Social Links
-- ✅ Footer with essential links
+- Responsive Navbar
+- Hero Section with Slider
+- Club Details & Mission
+- Training Programs Overview
+- Product Showcase Section
+- FAQ Section
+- Contact Form
+- Social Links
+- Footer with essential links
 
+---
 
-## 📁 Folder Structure
+## Folder Structure
 
 ```
 hockeys
@@ -65,29 +64,34 @@ hockeys
 
 ---
 
-## 🖼️ Screenshots
+## Screenshots
 
-### 🧭 Hero Banner & Navbar
+### Hero Banner & Navbar
 
 ![Hero Banner](./preview/hero.png)
 
-### 🚲 Club Details
+### Club Details
 
-![Featured Bikes](./preview/club%20details.png)
+![Club Details](./preview/club%20details.png)
 
-### 👣 Full page preview
+### Full Page Preview
 
 ![Preview](./preview/preview.png)
 
 ---
 
-## 📲 How to Use Locally
+## How to Use Locally
 
 1. **Clone the repo**
    ```bash
    git clone https://github.com/avijitbwas/hockeys.git
    cd hockeys
    ```
+2. **Open the project**
+
+   Open `index.html` in your browser.
+
+---
 
 # 👤 Author
 
@@ -96,7 +100,7 @@ hockeys
 ## :mailbox: Reach me out
 
 <p align="left">
-<a href="avijit0ae@gmail.com" target="_blank">
+<a href="mailto:avijit0ae@gmail.com" target="_blank">
   <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/mail.png" alt="Email" height="35" width="35" />
 </a>
 <a href="https://www.linkedin.com/in/avijitbwasb" target="_blank">
